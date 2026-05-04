@@ -1,0 +1,6 @@
+{
+  "name": "Remix: TextOptima: Hybrid GA-RL Feature Selector",
+  "description": "An intelligent framework for optimizing feature selection in high-dimensional text classification using Genetic Algorithms and Reinforcement Learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
